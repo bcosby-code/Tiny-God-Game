@@ -1,0 +1,6 @@
+{
+  "name": "Remix Tiny World — XR Tabletop God Game",
+  "description": "A miniature floating island on your table in passthrough AR. Pinch and pull to sculpt terrain, spread your fingers to summon rain, and cup your hands to shield villagers from storms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
